@@ -1,0 +1,50 @@
+# Collects new data, waits, and starts itself again. GitHub's own schedule often runs hours late, so it is only used to
+# start the chain again if it ever stops. The wait is the timer of the "hourly" environment, which holds the second job
+# without using a machine. To stop everything, disable this workflow in the Actions tab.
+name: Hourly
+on:
+  schedule:
+    - cron: "23 */3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: hourly # one chain at a time: a second start waits here and is replaced by the next one
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - name: Add what is new, one commit per log
+        run: |
+          failed=0
+          for log in log sea air; do
+            if python3 $log.py > "$RUNNER_TEMP/message"; then
+              cat "$RUNNER_TEMP/message"
+              .github/commit.sh "$RUNNER_TEMP/message"
+            else
+              echo "::warning::$log.py got no data; the next run adds what it missed"
+              failed=$((failed + 1))
+            fi
+          done
+          [ $failed -lt 3 ]
+  next:
+    needs: collect
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment: hourly
+    steps:
+      - name: Start the next run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for try in 1 2 3 4 5; do
+            gh workflow run hourly.yml -R "$GITHUB_REPOSITORY" --ref main && exit 0
+            sleep 60
+          done
+          exit 1
