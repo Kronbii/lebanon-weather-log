@@ -13,16 +13,9 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
-      - name: Add new reports
+      - name: Add new data
         run: |
           python3 log.py > "$RUNNER_TEMP/message"
           cat "$RUNNER_TEMP/message"
       - name: Commit if there is something new
-        run: |
-          git add data
-          git diff --cached --quiet && { echo "nothing new"; exit 0; }
-          git config user.name "kronbii"
-          git config user.email "145912020+Kronbii@users.noreply.github.com"
-          git commit -q -F "$RUNNER_TEMP/message"
-          git pull -q --rebase
-          git push -q
+        run: .github/commit.sh "$RUNNER_TEMP/message"
