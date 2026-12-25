@@ -17,7 +17,7 @@ class Log(unittest.TestCase):
         self.dir = Path(tmp.name)
 
     def rows(self, month):
-        return list(csv.DictReader((self.dir / f"{month}.csv").open(newline="")))
+        return list(csv.DictReader((self.dir / f"{month}.csv").read_text().splitlines()))
 
     def test_reading_is_decoded(self):
         row = log.metar_row(METAR)
