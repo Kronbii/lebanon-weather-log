@@ -30,35 +30,45 @@ def taf_row(r):
             "valid_to_utc": utc(r["validTimeTo"]), "raw": " ".join(r["rawTAF"].split())}
 
 
-def add(folder, rows, fields):
-    """Add the rows that are not in the monthly files yet; returns the times of the new ones."""
-    new, months = [], {}
+def add(folder, rows, fields, same=None, per=7):
+    """Add the rows that are not in the files yet; returns the times of the new ones.
+
+    Rows with equal `same` fields count as one (default: the time and the raw report). `per` is how much of the time
+    names the file: 7 gives one per month, 10 one per day.
+    """
+    same = same or (fields[0], "raw")
+    new, periods = [], {}
+
+    def key(r):
+        return tuple(r[k] for k in same)
+
     for row in rows:
-        months.setdefault(row[fields[0]][:7], []).append({k: "" if v is None else str(v) for k, v in row.items()})
-    for month, items in months.items():
-        path = folder / f"{month}.csv"
+        periods.setdefault(row[fields[0]][:per], []).append({k: "" if v is None else str(v) for k, v in row.items()})
+    for period, items in periods.items():
+        path = folder / f"{period}.csv"
         have = list(csv.DictReader(path.open(newline=""))) if path.exists() else []
-        seen = {(r[fields[0]], r["raw"]) for r in have}
-        fresh = [r for r in {(r[fields[0]], r["raw"]): r for r in items}.values() if (r[fields[0]], r["raw"]) not in seen]
+        seen = {key(r) for r in have}
+        fresh = [r for r in {key(r): r for r in items}.values() if key(r) not in seen]
         if fresh:
             folder.mkdir(parents=True, exist_ok=True)
             with path.open("w", newline="") as f:
                 w = csv.DictWriter(f, fields, lineterminator="\n")
                 w.writeheader()
-                w.writerows(sorted(have + fresh, key=lambda r: (r[fields[0]], r["raw"])))
+                w.writerows(sorted(have + fresh, key=key))
             new += [r[fields[0]] for r in fresh]
     return new
 
 
-def fetch(kind, stations, extra=""):
-    req = urllib.request.Request(f"{API}/{kind}?ids={','.join(stations)}&format=json{extra}", headers={"User-Agent": "lebanon-weather-log"})
+def fetch(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "lebanon-weather-log"})
     with urllib.request.urlopen(req, timeout=60) as r:
         body = r.read()
     return json.loads(body) if body.strip() else []
 
 
 def main(root=Path("data")):
-    metars, tafs = fetch("metar", METAR_STATIONS, "&hours=36"), fetch("taf", TAF_STATIONS)
+    metars = fetch(f"{API}/metar?ids={','.join(METAR_STATIONS)}&format=json&hours=36")
+    tafs = fetch(f"{API}/taf?ids={','.join(TAF_STATIONS)}&format=json")
     if not metars:
         sys.exit("the source returned no reports")
     readings, forecasts = [], []
