@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" role="img" aria-label="Temperature">
+<style>text{font:12px system-ui,sans-serif}.title{font-size:15px;font-weight:600}.line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.limit{stroke-width:1.5;stroke-dasharray:6 4}.page{fill:#ffffff}.ink{fill:#191919}.soft{fill:#666666}.grid{stroke:#e4e4e4}.limit{stroke:#666666}.ring{stroke:#ffffff}.l0{stroke:#257de0}.f0{fill:#257de0}.l1{stroke:#f47230}.f1{fill:#f47230}.l2{stroke:#00b894}.f2{fill:#00b894}.l3{stroke:#f2a600}.f3{fill:#f2a600}.l4{stroke:#ee7fac}.f4{fill:#ee7fac}.l5{stroke:#008a17}.f5{fill:#008a17}.l6{stroke:#6a4ce2}.f6{fill:#6a4ce2}.l7{stroke:#ec4647}.f7{fill:#ec4647}@media(prefers-color-scheme:dark){.page{fill:#191919}.ink{fill:#efefef}.soft{fill:#9c9c9c}.grid{stroke:#383838}.limit{stroke:#9c9c9c}.ring{stroke:#191919}.l0{stroke:#338ced}.f0{fill:#338ced}.l1{stroke:#e76624}.f1{fill:#e76624}.l2{stroke:#00a888}.f2{fill:#00a888}.l3{stroke:#d28e05}.f3{fill:#d28e05}.l4{stroke:#e24d8b}.f4{fill:#e24d8b}.l5{stroke:#0aac23}.f5{fill:#0aac23}.l6{stroke:#9887ef}.f6{fill:#9887ef}.l7{stroke:#eb6263}.f7{fill:#eb6263}}</style>
+<rect class="page" width="760" height="320" rx="8"/>
+<text class="ink title" x="16" y="26">Temperature</text>
+<text class="soft" x="740" y="26" text-anchor="end">°C</text>
+<rect class="f0" x="16" y="42" width="14" height="4" rx="2"/><text class="ink" x="36" y="48">Larnaca</text>
+<rect class="f1" x="109" y="42" width="14" height="4" rx="2"/><text class="ink" x="129" y="48">Paphos</text>
+<rect class="f2" x="195" y="42" width="14" height="4" rx="2"/><text class="ink" x="215" y="48">Akrotiri</text>
+<rect class="f3" x="295" y="42" width="14" height="4" rx="2"/><text class="ink" x="315" y="48">Damascus</text>
+<line class="grid" x1="52" x2="740" y1="286.0" y2="286.0"/><text class="soft" x="44" y="290.0" text-anchor="end">0</text>
+<line class="grid" x1="52" x2="740" y1="243.6" y2="243.6"/><text class="soft" x="44" y="247.6" text-anchor="end">5</text>
+<line class="grid" x1="52" x2="740" y1="201.2" y2="201.2"/><text class="soft" x="44" y="205.2" text-anchor="end">10</text>
+<line class="grid" x1="52" x2="740" y1="158.8" y2="158.8"/><text class="soft" x="44" y="162.8" text-anchor="end">15</text>
+<line class="grid" x1="52" x2="740" y1="116.4" y2="116.4"/><text class="soft" x="44" y="120.4" text-anchor="end">20</text>
+<line class="grid" x1="52" x2="740" y1="74.0" y2="74.0"/><text class="soft" x="44" y="78.0" text-anchor="end">25</text>
+<text class="soft" x="52.0" y="308" text-anchor="middle">00:00</text>
+<text class="soft" x="224.0" y="308" text-anchor="middle">06:00</text>
+<text class="soft" x="396.0" y="308" text-anchor="middle">12:00</text>
+<text class="soft" x="568.0" y="308" text-anchor="middle">18:00</text>
+<text class="soft" x="740.0" y="308" text-anchor="middle">24:00</text>
+<polyline class="line l0" points="66.3,167.3 80.7,167.3 95.0,167.3 109.3,167.3 123.7,167.3 138.0,167.3 152.3,167.3 166.7,167.3 181.0,167.3 195.3,167.3 209.7,167.3 224.0,158.8 238.3,141.8 252.7,124.9 267.0,124.9 281.3,116.4 295.7,116.4 310.0,107.9 324.3,107.9 338.7,107.9 353.0,107.9 367.3,107.9 381.7,107.9 396.0,107.9 410.3,107.9 424.7,107.9 439.0,116.4 453.3,116.4 467.7,124.9 482.0,124.9 496.3,124.9 510.7,133.4 525.0,141.8 539.3,141.8 553.7,141.8 568.0,141.8 582.3,150.3 596.7,150.3 611.0,150.3 625.3,150.3 639.7,158.8 654.0,158.8 668.3,158.8 682.7,150.3 697.0,150.3 711.3,150.3 725.7,158.8"/>
+<polyline class="line l1" points="66.3,192.7 80.7,192.7 95.0,184.2 109.3,192.7 123.7,192.7 138.0,184.2 152.3,167.3 166.7,184.2 181.0,167.3 195.3,175.8 209.7,150.3 224.0,141.8 238.3,107.9 252.7,99.4 267.0,107.9 281.3,91.0 295.7,82.5 310.0,82.5 324.3,99.4 338.7,91.0 353.0,91.0 367.3,82.5 381.7,82.5 396.0,82.5 410.3,91.0 424.7,91.0 439.0,99.4 453.3,99.4 467.7,99.4 482.0,99.4 496.3,99.4 510.7,107.9 525.0,99.4 539.3,99.4 553.7,99.4 568.0,99.4 582.3,99.4 596.7,99.4 611.0,99.4 625.3,99.4 639.7,99.4 654.0,99.4 668.3,99.4 682.7,99.4 697.0,99.4 711.3,99.4 725.7,99.4"/>
+<polyline class="line l2" points="75.9,141.8 104.6,141.8 133.2,141.8 161.9,141.8 176.2,141.8 190.6,141.8 204.9,133.4 219.2,133.4 233.6,124.9 247.9,116.4 262.2,116.4 276.6,116.4 290.9,116.4 305.2,116.4 319.6,116.4 333.9,107.9 348.2,107.9 362.6,107.9 376.9,107.9 391.2,107.9 419.9,116.4 448.6,116.4 477.2,124.9 505.9,124.9 520.2,124.9 534.6,124.9 548.9,124.9 563.2,124.9 577.6,124.9 591.9,124.9 606.2,124.9 620.6,124.9 649.2,124.9 677.9,133.4 706.6,124.9 735.2,133.4"/>
+<polyline class="line l3" points="80.7,243.6 109.3,252.1 138.0,252.1 166.7,252.1 195.3,252.1 224.0,243.6 252.7,201.2 281.3,167.3 310.0,150.3 338.7,133.4 367.3,124.9 396.0,116.4 424.7,124.9 453.3,133.4 482.0,141.8 510.7,150.3 539.3,150.3 568.0,167.3 596.7,175.8 625.3,184.2 654.0,192.7 682.7,175.8 711.3,184.2"/>
+</svg>
