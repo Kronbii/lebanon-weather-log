@@ -1,7 +1,7 @@
 """Add the air quality of five Lebanese cities to data/air/, once for each new run of the CAMS Europe model.
 
-These are model values, not measurements: no public sensor network has a working station in Lebanon. The model runs once
-a day, so there is one update a day with that day's 24 hours. Source: Copernicus (CAMS), through Open-Meteo.
+These are model values, not measurements: Sensor.Community had no active sensor in Lebanon in December 2026. The model
+runs once a day, so there is one update a day with that day's 24 hours. Source: Copernicus (CAMS), through Open-Meteo.
 """
 import datetime as dt, sys
 from pathlib import Path

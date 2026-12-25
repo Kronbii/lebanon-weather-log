@@ -20,8 +20,8 @@ forecasts. The script still asks for them, so they will appear under `data/metar
 **The sea level is from Cyprus.** Lebanon's one gauge, in Batroun, was stuck at the same value on 25 December 2026. Each
 gauge has its own zero, so compare changes, not levels. The readings have had no quality control.
 
-**The air quality is not measured.** No public sensor network has a working station in Lebanon, so these are the values of
-the CAMS Europe model, which has a grid of about 10 km.
+**The air quality is not measured.** The one open sensor network I checked, Sensor.Community, had no active sensor in
+Lebanon in December 2026, so these are the values of the CAMS Europe model, which has a grid of about 10 km.
 
 Each run also adds what earlier runs missed. To run one yourself: `python3 log.py`, `sea.py` or `air.py` (no packages
 needed).
