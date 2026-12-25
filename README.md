@@ -1,19 +1,36 @@
 # Lebanon weather log
 
-Airport weather reports from around Lebanon, saved every hour by GitHub Actions. The public feed keeps only recent
-reports; this repo keeps them all, so weather model runs such as
+Weather, sea level and air quality around Lebanon, saved by GitHub Actions as they come out. The public feeds are made
+for the latest values; this repo keeps them all, so weather model runs such as
 [wrf-lebanon-pilot](https://github.com/Kronbii/wrf-lebanon-pilot) can be checked against what was measured.
 
 | Folder | What | Stations |
 |---|---|---|
 | `data/metar/` | readings (METAR): temperature, dew point, wind, visibility, pressure | Larnaca `LCLK`, Paphos `LCPH`, Akrotiri `LCRA`, Damascus `OSDI` |
 | `data/taf/` | official airport forecasts (TAF) | Beirut `OLBA` |
+| `data/sea/` | sea level in metres, median of each 5 minutes | Larnaca `larn3`, Paralimni `para1`, Limassol `leme`, Paphos `pafo` |
+| `data/air/` | PM2.5, PM10, dust, NO2 and ozone in µg/m³, hourly **model values** | Beirut, Tripoli, Saida, Zahle, Baalbek |
 
-There is one CSV per station and month. Times are UTC, and the original report is in the `raw` column.
+There is one CSV per station and month, and one per day for sea level. Times are UTC. Weather and sea level are updated
+every hour, air quality once a day.
 
 **Beirut has no readings here.** The airport has not shared its METARs internationally since 26 March 2026, only its
 forecasts. The script still asks for them, so they will appear under `data/metar/OLBA/` if they return.
 
-Each run asks for the last 36 hours and adds what is missing. To run it yourself: `python3 log.py` (no packages needed).
+**The sea level is from Cyprus.** Lebanon's one gauge, in Batroun, was stuck at the same value on 25 December 2026. Each
+gauge has its own zero, so compare changes, not levels. The readings have had no quality control.
 
-Source: [aviationweather.gov](https://aviationweather.gov/data/api/), US National Weather Service. Not for flight planning.
+**The air quality is not measured.** No public sensor network has a working station in Lebanon, so these are the values of
+the CAMS Europe model, which has a grid of about 10 km.
+
+Each run also adds what earlier runs missed. To run one yourself: `python3 log.py`, `sea.py` or `air.py` (no packages
+needed).
+
+## Sources
+
+- Airport reports: [aviationweather.gov](https://aviationweather.gov/data/api/), US National Weather Service. Not for flight
+  planning.
+- Sea level: Flanders Marine Institute (VLIZ); Intergovernmental Oceanographic Commission (IOC): Sea level station
+  monitoring facility, <https://www.ioc-sealevelmonitoring.org>, DOI [10.14284/482](https://doi.org/10.14284/482).
+- Air quality: contains Copernicus Atmosphere Monitoring Service information, through [Open-Meteo](https://open-meteo.com)
+  (CC BY 4.0).
