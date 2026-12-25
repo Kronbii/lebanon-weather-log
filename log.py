@@ -46,7 +46,7 @@ def add(folder, rows, fields, same=None, per=7):
         periods.setdefault(row[fields[0]][:per], []).append({k: "" if v is None else str(v) for k, v in row.items()})
     for period, items in periods.items():
         path = folder / f"{period}.csv"
-        have = list(csv.DictReader(path.open(newline=""))) if path.exists() else []
+        have = list(csv.DictReader(path.read_text().splitlines())) if path.exists() else []
         seen = {key(r) for r in have}
         fresh = [r for r in {key(r): r for r in items}.values() if key(r) not in seen]
         if fresh:

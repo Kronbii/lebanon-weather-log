@@ -12,7 +12,15 @@ for the latest values; this repo keeps them all, so weather model runs such as
 | `data/air/` | PM2.5, PM10, dust, NO2 and ozone in µg/m³, hourly **model values** | Beirut, Tripoli, Saida, Zahle, Baalbek |
 
 There is one CSV per station and month, and one per day for sea level. Times are UTC. Weather and sea level are updated
-every hour, air quality once a day.
+about every half hour, air quality once a day.
+
+- **`reports/`** has a page with a chart for each log and finished day. Each comes in as a pull request.
+- **Issues** are opened for thunderstorms, fog, sand and strong wind at the airports, storms in the Beirut forecast, very bad
+  air, and stations that go silent, and closed when they are over.
+- **Discussions** has a short briefing every morning.
+
+All of it is written by the scripts here and in [my profile repo](https://github.com/Kronbii/Kronbii/tree/main/autopilot),
+without anybody checking it.
 
 **Beirut has no readings here.** The airport has not shared its METARs internationally since 26 March 2026, only its
 forecasts. The script still asks for them, so they will appear under `data/metar/OLBA/` if they return.
