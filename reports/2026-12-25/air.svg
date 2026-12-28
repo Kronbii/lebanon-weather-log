@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" role="img" aria-label="PM2.5, CAMS Europe model">
+<style>text{font:12px system-ui,sans-serif}.title{font-size:15px;font-weight:600}.line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.limit{stroke-width:1.5;stroke-dasharray:6 4}.page{fill:#ffffff}.ink{fill:#191919}.soft{fill:#666666}.grid{stroke:#e4e4e4}.limit{stroke:#666666}.ring{stroke:#ffffff}.l0{stroke:#257de0}.f0{fill:#257de0}.l1{stroke:#f47230}.f1{fill:#f47230}.l2{stroke:#00b894}.f2{fill:#00b894}.l3{stroke:#f2a600}.f3{fill:#f2a600}.l4{stroke:#ee7fac}.f4{fill:#ee7fac}.l5{stroke:#008a17}.f5{fill:#008a17}.l6{stroke:#6a4ce2}.f6{fill:#6a4ce2}.l7{stroke:#ec4647}.f7{fill:#ec4647}@media(prefers-color-scheme:dark){.page{fill:#191919}.ink{fill:#efefef}.soft{fill:#9c9c9c}.grid{stroke:#383838}.limit{stroke:#9c9c9c}.ring{stroke:#191919}.l0{stroke:#338ced}.f0{fill:#338ced}.l1{stroke:#e76624}.f1{fill:#e76624}.l2{stroke:#00a888}.f2{fill:#00a888}.l3{stroke:#d28e05}.f3{fill:#d28e05}.l4{stroke:#e24d8b}.f4{fill:#e24d8b}.l5{stroke:#0aac23}.f5{fill:#0aac23}.l6{stroke:#9887ef}.f6{fill:#9887ef}.l7{stroke:#eb6263}.f7{fill:#eb6263}}</style>
+<rect class="page" width="760" height="320" rx="8"/>
+<text class="ink title" x="16" y="26">PM2.5, CAMS Europe model</text>
+<text class="soft" x="740" y="26" text-anchor="end">µg/m³</text>
+<rect class="f0" x="16" y="42" width="14" height="4" rx="2"/><text class="ink" x="36" y="48">Beirut</text>
+<rect class="f1" x="102" y="42" width="14" height="4" rx="2"/><text class="ink" x="122" y="48">Tripoli</text>
+<rect class="f2" x="195" y="42" width="14" height="4" rx="2"/><text class="ink" x="215" y="48">Saida</text>
+<rect class="f3" x="274" y="42" width="14" height="4" rx="2"/><text class="ink" x="294" y="48">Zahle</text>
+<rect class="f4" x="353" y="42" width="14" height="4" rx="2"/><text class="ink" x="373" y="48">Baalbek</text>
+<line class="limit" x1="446" x2="468" y1="44" y2="44"/><text class="soft" x="474" y="48">WHO 24-hour guideline (15)</text>
+<line class="grid" x1="52" x2="740" y1="286.0" y2="286.0"/><text class="soft" x="44" y="290.0" text-anchor="end">0</text>
+<line class="grid" x1="52" x2="740" y1="243.6" y2="243.6"/><text class="soft" x="44" y="247.6" text-anchor="end">10</text>
+<line class="grid" x1="52" x2="740" y1="201.2" y2="201.2"/><text class="soft" x="44" y="205.2" text-anchor="end">20</text>
+<line class="grid" x1="52" x2="740" y1="158.8" y2="158.8"/><text class="soft" x="44" y="162.8" text-anchor="end">30</text>
+<line class="grid" x1="52" x2="740" y1="116.4" y2="116.4"/><text class="soft" x="44" y="120.4" text-anchor="end">40</text>
+<line class="grid" x1="52" x2="740" y1="74.0" y2="74.0"/><text class="soft" x="44" y="78.0" text-anchor="end">50</text>
+<text class="soft" x="52.0" y="308" text-anchor="middle">00:00</text>
+<text class="soft" x="224.0" y="308" text-anchor="middle">06:00</text>
+<text class="soft" x="396.0" y="308" text-anchor="middle">12:00</text>
+<text class="soft" x="568.0" y="308" text-anchor="middle">18:00</text>
+<text class="soft" x="740.0" y="308" text-anchor="middle">24:00</text>
+<line class="limit" x1="52" x2="740" y1="222.4" y2="222.4"/>
+<polyline class="line l0" points="52.0,204.2 80.7,208.8 109.3,212.2 138.0,215.6 166.7,216.5 195.3,216.9 224.0,215.2 252.7,213.1 281.3,213.1 310.0,212.2 338.7,210.5 367.3,203.7 396.0,194.0 424.7,183.0 453.3,162.6 482.0,158.4 510.7,144.4 539.3,119.4 568.0,99.9 596.7,99.0 625.3,104.5 654.0,126.6 682.7,160.9 711.3,176.2"/>
+<polyline class="line l1" points="52.0,204.6 80.7,208.4 109.3,217.3 138.0,221.1 166.7,219.9 195.3,218.2 224.0,214.8 252.7,213.5 281.3,212.2 310.0,210.1 338.7,207.1 367.3,202.5 396.0,194.0 424.7,181.7 453.3,175.3 482.0,164.7 510.7,164.3 539.3,163.5 568.0,141.4 596.7,139.7 625.3,153.7 654.0,171.5 682.7,176.2 711.3,174.5"/>
+<polyline class="line l2" points="52.0,218.6 80.7,222.4 109.3,225.4 138.0,227.5 166.7,229.2 195.3,229.6 224.0,227.9 252.7,224.5 281.3,220.7 310.0,219.0 338.7,216.5 367.3,214.8 396.0,212.2 424.7,209.7 453.3,204.2 482.0,198.2 510.7,184.2 539.3,163.5 568.0,154.6 596.7,152.9 625.3,149.0 654.0,146.1 682.7,157.5 711.3,169.8"/>
+<polyline class="line l3" points="52.0,194.4 80.7,199.9 109.3,207.6 138.0,214.8 166.7,216.0 195.3,216.9 224.0,218.6 252.7,224.1 281.3,230.0 310.0,236.0 338.7,235.5 367.3,234.7 396.0,233.8 424.7,232.2 453.3,230.0 482.0,225.8 510.7,217.3 539.3,207.1 568.0,195.7 596.7,186.4 625.3,180.4 654.0,181.7 682.7,187.2 711.3,191.9"/>
+<polyline class="line l4" points="52.0,233.8 80.7,237.2 109.3,240.2 138.0,242.8 166.7,243.6 195.3,244.0 224.0,242.8 252.7,242.8 281.3,248.3 310.0,247.4 338.7,248.7 367.3,248.3 396.0,247.0 424.7,244.9 453.3,242.8 482.0,238.9 510.7,234.3 539.3,228.8 568.0,223.7 596.7,219.9 625.3,216.9 654.0,215.2 682.7,214.3 711.3,213.9"/>
+</svg>
