@@ -42,3 +42,5 @@ needed).
   monitoring facility, <https://www.ioc-sealevelmonitoring.org>, DOI [10.14284/482](https://doi.org/10.14284/482).
 - Air quality: contains Copernicus Atmosphere Monitoring Service information, through [Open-Meteo](https://open-meteo.com)
   (CC BY 4.0).
+
+Built by Rami Kronbi, engineer in Beirut — [ramikronbi.com](https://ramikronbi.com)
