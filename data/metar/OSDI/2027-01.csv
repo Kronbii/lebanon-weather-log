@@ -1,0 +1,2 @@
+time_utc,type,temp_c,dewpoint_c,wind_dir_deg,wind_kt,gust_kt,visibility_mi,qnh_hpa,raw
+2027-01-01T00:00Z,METAR,0,-2,340,4,,4.35,1022,METAR OSDI 010000Z 34004KT 7000 00/M02 Q1022
